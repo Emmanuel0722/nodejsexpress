@@ -1,0 +1,16 @@
+{
+  "name": "nodejsexpress",
+  "version": "1.0.0",
+  "description": "Project to practice with nodejs and express",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env server",
+    "dev": "node --env-file=.env --watch server"
+  },
+  "author": "Emmanuel Acosta",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
